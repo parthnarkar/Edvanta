@@ -62,7 +62,7 @@ class Config:
 
     # Gemini AI settings (Primary AI provider)
     GEMINI_API_KEY = os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")
-    GEMINI_MODEL_NAME = os.getenv("GEMINI_MODEL_NAME", "gemini-2.5-flash")
+    GEMINI_MODEL_NAME = os.getenv("GEMINI_MODEL_NAME") or "gemini-2.5-flash"
 
     # Gemini AI model parameters
     GEMINI_TEMPERATURE = float(os.getenv("GEMINI_TEMPERATURE", "0.7"))

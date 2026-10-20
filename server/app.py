@@ -1,7 +1,7 @@
 """Local development server for Edvanta backend.
 
 For Vercel deployment, see api/index.py
-For local testing, run: python index.py
+For local testing, run: python app.py
 """
 
 from api.index import app
